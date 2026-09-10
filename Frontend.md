@@ -1,6 +1,7 @@
 # Frontend
 
 React + TypeScript app built with Vite, styled with Tailwind CSS.
+Git repository is [here](https://github.com/sonina-marina/Decision-Support-System-for-Marketplace-Pricing-Strategy-Frontend)
 
 ## Folder structure
 
