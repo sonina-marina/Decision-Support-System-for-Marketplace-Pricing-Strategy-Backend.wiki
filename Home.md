@@ -46,13 +46,13 @@ Target user: marketplace sellers who need to understand how different factors af
 **Frontend:** React, TypeScript, Vite, Tailwind CSS, React Router, react-i18next, lucide-react
 **Backend:** Python, FastAPI, SQLAlchemy (async), PostgreSQL, Alembic, Pydantic, JWT authentication
 
-See [Backend](Back) and [Frontend](Front) for architecture details, and [Setup Guide](Setup-Guide) to run the project locally.
+See [Backend](Backend) and [Frontend](Frontend) for architecture details, and [Setup Guide](Setup-Guide) to run the project locally.
 
 ## Demo
 
 <!-- TODO: link the walkthrough video here once recorded -->
 
 ## Wiki contents
-- [Backend](Back) - architecture, layers, domain model
-- [Frontend](Front) - architecture, folder structure, key flows
+- [Backend](Backend) - architecture, layers, domain model
+- [Frontend](Frontend) - architecture, folder structure, key flows
 - [Setup Guide](Setup-Guide) - installation, running locally, usage walkthrough
