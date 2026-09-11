@@ -3,6 +3,7 @@
 ## Backend
 
 ```bash
+git clone https://github.com/sonina-marina/Decision-Support-System-for-Marketplace-Pricing-Strategy-Backend
 cd dss_backend
 python -m venv .venv
 source .venv/bin/activate  # Windows: .venv\Scripts\activate
@@ -18,6 +19,7 @@ uvicorn src.main:app --reload
 ## Frontend
 
 ```bash
+git clone https://github.com/sonina-marina/Decision-Support-System-for-Marketplace-Pricing-Strategy-Frontend
 cd dss_frontend
 npm install
 npm run dev
