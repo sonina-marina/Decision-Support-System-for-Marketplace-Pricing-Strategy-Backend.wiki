@@ -52,7 +52,7 @@ All other endpoints require `Authorization: Bearer <token>` (`HTTPBearer` securi
 - `ltv = cm × sales / buyers`
 - `productRoi = (cm / ltc) × 100`
 
-This exact formula set is also ported 1:1 to the frontend (see [Frontend](Front)) so the standalone calculator and scenario comparison can recalculate instantly on every keystroke without a network round trip. Only calculations that must be persisted (`POST /api/v1/metrics/`, `POST /api/v1/metrics/custom`) go through the API.
+This exact formula set is also ported 1:1 to the frontend (see [Frontend](Frontend)) so the standalone calculator and scenario comparison can recalculate instantly on every keystroke without a network round trip. Only calculations that must be persisted (`POST /api/v1/metrics/`, `POST /api/v1/metrics/custom`) go through the API.
 
 ## Key endpoint groups
 
