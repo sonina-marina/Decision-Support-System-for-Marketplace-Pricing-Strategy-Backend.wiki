@@ -2,7 +2,7 @@
 
 **A decision-support system for marketplace pricing, built on unit economics metrics.**
 
-▶️ [Watch Project Overview on YouTube](https://youtu.be/Itb55IXwvz0?si=TypxJau-3-aq8Yh1)
+▶️ [Watch Project Overview on YouTube](https://youtu.be/p9BO9K-YXpE)
 
 Sellers on marketplaces enter data about a product, its costs, and sales funnel parameters. PriceLens calculates unit economics metrics, helps identify problem spots in pricing, and lets sellers model alternative pricing scenarios before applying any decision in the real marketplace.
 
